@@ -1,0 +1,8 @@
+0000000000000000000000000000000000000000 262a51351e3f743f0516336f28716efc604248bb stopthecap <kovalenkod2048@gmail.com> 1766130609 +0200	commit (initial): first commit
+262a51351e3f743f0516336f28716efc604248bb 262a51351e3f743f0516336f28716efc604248bb stopthecap <kovalenkod2048@gmail.com> 1766130609 +0200	Branch: renamed refs/heads/master to refs/heads/main
+262a51351e3f743f0516336f28716efc604248bb 03f8a24739f1be68014e6322eea82ec6007415e3 stopthecap <kovalenkod2048@gmail.com> 1766133238 +0200	pull --tags origin main: Fast-forward
+03f8a24739f1be68014e6322eea82ec6007415e3 3256b3dbd256278994a814d0031562e8020e6bfa stopthecap <kovalenkod2048@gmail.com> 1766133610 +0200	commit: Changed name
+3256b3dbd256278994a814d0031562e8020e6bfa 636b9073ee3610319b7ca649fa108514b051e2d7 stopthecap <kovalenkod2048@gmail.com> 1766133946 +0200	commit: Some fixes
+636b9073ee3610319b7ca649fa108514b051e2d7 aa21524a544f87deac3c7363ecc4cc82b64ec583 stopthecap <kovalenkod2048@gmail.com> 1766134096 +0200	commit: List fix
+aa21524a544f87deac3c7363ecc4cc82b64ec583 aa42989e5f93657b762137de2f4872fc008d912c stopthecap <kovalenkod2048@gmail.com> 1766134376 +0200	commit: Fixing lists: attempt number 2
+aa42989e5f93657b762137de2f4872fc008d912c 8e20a695b912f45b5381416defea171294202f07 stopthecap <kovalenkod2048@gmail.com> 1766134477 +0200	commit: fixing for ul
